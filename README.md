@@ -55,3 +55,27 @@ I build websites, small tools and digital products,
 git push origin main
 # thanks for visiting ❤
 ```
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=FF1E2D&center=true&vCenter=true&width=650&lines=I+build+websites+that+ship;Pixel+by+pixel%2C+code+by+code;Dhaka+%E2%86%92+the+internet;git+push+origin+main" alt="Typing SVG" />
+</div>
+
+### `> activity`
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kingemon420&theme=redical&hide_border=true&bg_color=050505&color=ff1e2d&line=ff5a1e&point=ffc21e" width="100%" />
+</div>
+
+### `> trophies`
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=kingemon420&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" />
+</div>
+
+<div align="center">
+
+![Profile views](https://komarev.com/ghpvc/?username=kingemon420&color=ff1e2d&style=flat-square&label=PROFILE+VIEWS)
+
+> *"First, solve the problem. Then, write the code."*
+
+</div>
