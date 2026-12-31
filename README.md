@@ -7,12 +7,12 @@
 ```text
 Emon — builder from Dhaka, Bangladesh.
 I build websites, small tools and digital products,
-and I run Follow Bazar BD.
+
 ```
 
-- 🔭 Currently building: **Follow Bazar BD** and web tools
+- 🔭 Currently building: web tools and digital products
 - 🌱 Learning by shipping: HTML · CSS · JavaScript · Python
-- 💬 Ask me about: websites, SMM, posters and automation ideas
+- 💬 Ask me about: websites, posters and automation ideas
 - ⚡ Fun fact: if it can be coded, I will try to code it
 
 ### `> stack`
@@ -41,7 +41,6 @@ and I run Follow Bazar BD.
 
 | Project | What it is |
 |---|---|
-| [Follow Bazar BD](https://noisecashbd999-bit.github.io/follow-bazar-bd/) | Order website for social media services |
 | [I Love You, Asha](https://noisecashbd999-bit.github.io/i-love-you-asha/) | Thousands of glowing phrases forming a portrait |
 | [anonymous-notes](https://github.com/kingemon420/anonymous-notes) | Anonymous notes web app |
 
