@@ -69,7 +69,7 @@ git push origin main
 ### `> trophies`
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=kingemon420&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" />
+  <img src="https://github-trophies.vercel.app/?username=kingemon420&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" />
 </div>
 
 <div align="center">
