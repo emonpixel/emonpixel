@@ -29,12 +29,12 @@ I build websites, small tools and digital products,
 ### `> stats`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=emonbuilds&show_icons=true&theme=dark&hide_border=true&bg_color=050505&title_color=ff1e2d&icon_color=ff1e2d&text_color=dddddd" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emonbuilds&layout=compact&theme=dark&hide_border=true&bg_color=050505&title_color=ff1e2d&text_color=dddddd" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=emonpixel&show_icons=true&theme=dark&hide_border=true&bg_color=050505&title_color=ff1e2d&icon_color=ff1e2d&text_color=dddddd" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emonpixel&layout=compact&theme=dark&hide_border=true&bg_color=050505&title_color=ff1e2d&text_color=dddddd" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=emonbuilds&theme=dark&hide_border=true&background=050505&ring=FF1E2D&fire=FF1E2D&currStreakLabel=FF1E2D" />
+  <img src="https://streak-stats.demolab.com?user=emonpixel&theme=dark&hide_border=true&background=050505&ring=FF1E2D&fire=FF1E2D&currStreakLabel=FF1E2D" />
 </div>
 
 ### `> projects`
@@ -42,13 +42,13 @@ I build websites, small tools and digital products,
 | Project | What it is |
 |---|---|
 | [I Love You, Asha](https://noisecashbd999-bit.github.io/i-love-you-asha/) | Thousands of glowing phrases forming a portrait |
-| [anonymous-notes](https://github.com/emonbuilds/anonymous-notes) | Anonymous notes web app |
+| [anonymous-notes](https://github.com/emonpixel/anonymous-notes) | Anonymous notes web app |
 
 ### `> connect`
 
 <p>
   <a href="https://www.instagram.com/oggy.292"><img src="https://img.shields.io/badge/Instagram-0d0d0d?style=for-the-badge&logo=instagram&logoColor=ff1e2d" /></a>
-  <a href="https://github.com/emonbuilds"><img src="https://img.shields.io/badge/GitHub-0d0d0d?style=for-the-badge&logo=github&logoColor=ff1e2d" /></a>
+  <a href="https://github.com/emonpixel"><img src="https://img.shields.io/badge/GitHub-0d0d0d?style=for-the-badge&logo=github&logoColor=ff1e2d" /></a>
 </p>
 
 ```bash
@@ -63,18 +63,18 @@ git push origin main
 ### `> activity`
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=emonbuilds&theme=redical&hide_border=true&bg_color=050505&color=ff1e2d&line=ff5a1e&point=ffc21e" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=emonpixel&theme=redical&hide_border=true&bg_color=050505&color=ff1e2d&line=ff5a1e&point=ffc21e" width="100%" />
 </div>
 
 ### `> trophies`
 
 <div align="center">
-  <img src="https://github-trophies.vercel.app/?username=emonbuilds&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" />
+  <img src="https://github-trophies.vercel.app/?username=emonpixel&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" />
 </div>
 
 <div align="center">
 
-![Profile views](https://komarev.com/ghpvc/?username=emonbuilds&color=ff1e2d&style=flat-square&label=PROFILE+VIEWS)
+![Profile views](https://komarev.com/ghpvc/?username=emonpixel&color=ff1e2d&style=flat-square&label=PROFILE+VIEWS)
 
 > *"First, solve the problem. Then, write the code."*
 
