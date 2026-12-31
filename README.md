@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner-flame3.svg" width="100%" alt="EMON — pixel portrait banner" />
+  <img src="./banner-smoke.svg" width="100%" alt="EMON — pixel portrait banner" />
 </div>
 
 ### `> whoami`
